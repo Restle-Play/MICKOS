@@ -42,9 +42,7 @@ def calc() :
             except ZeroDivisionError :
                 print("Tidak bisa dibagi 0")     
             except ValueError :
-                print("Harus Angka")
-            except ValueError :
-                print("Argumen kurang")
+                print("Argumen kurang atau Harus angka")
         elif command == "exit" :
             print("Back to the main")
             break
