@@ -17,7 +17,8 @@ def calc() :
         SUB : SUBTRACTOR
         MUL : MULTIPLICATION
         DIV  DIVISION
-        exit : Exit the program""")
+        exit : Exit the program
+        clear : Clear the page""")
         elif command == "clear" :
             os.system("clear")
         elif len(tokens) == 3 :
