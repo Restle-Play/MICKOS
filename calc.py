@@ -1,4 +1,5 @@
 def calc() :
+    import os
     operation = {
     "add" : "+",
     "sub" : "-",
@@ -17,6 +18,8 @@ def calc() :
         MUL : MULTIPLICATION
         DIV  DIVISION
         exit : Exit the program""")
+        elif command == "clear" :
+            os.system("clear")
         elif len(tokens) == 3 :
             try:
                 a = operation[tokens[0]]
